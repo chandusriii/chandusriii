@@ -1605,9 +1605,11 @@ textarea.form-input::-webkit-resizer { display: none; }
 
   .filter-list {
     display: flex;
+    flex-wrap: wrap;
     justify-content: flex-start;
     align-items: center;
-    gap: 25px;
+    column-gap: 25px;
+    row-gap: 12px;
     padding-left: 5px;
     margin-bottom: 30px;
   }
