@@ -166,29 +166,17 @@
       </article>
 
 
-      <!--  #PORTFOLIO  -->
-      <article class="portfolio" data-page="portfolio">
-
-        <header>
-          <h2 class="h2 article-title">Portfolio</h2>
-        </header>
-
-        <section class="projects">
-
-          <!--
-            Filter buttons — button text must match data-category values (case-insensitive).
-            Filter categories used below:
-              "automotive systems"
-              "cfd simulations"
-              "mechanical design"
-              "deep learning"
+      <!--
+            Primary project filters: Machine Learning, Deep Learning,
+            Generative AI, and Reinforcement Learning.
           -->
 
           <ul class="filter-list">
             <li class="filter-item"><button class="active" data-filter-btn>All</button></li>
-            <li class="filter-item"><button data-filter-btn>Machine learning</button></li>
-            <li class="filter-item"><button data-filter-btn>Deep learning</button></li>
-            <li class="filter-item"><button data-filter-btn>AI</button></li>
+            <li class="filter-item"><button data-filter-btn>Machine Learning</button></li>
+            <li class="filter-item"><button data-filter-btn>Deep Learning</button></li>
+            <li class="filter-item"><button data-filter-btn>Generative AI</button></li>
+            <li class="filter-item"><button data-filter-btn>Reinforcement Learning</button></li>
           </ul>
 
           <div class="filter-select-box">
@@ -200,20 +188,26 @@
               </div>
             </button>
 
-            <ul class="select-list"><li class="select-item"><button data-select-item>All</button></li><li class="select-item"><button data-select-item>Machine learning</button></li><li class="select-item"><button data-select-item>Deep learning</button></li><li class="select-item"><button data-select-item>AI</button></li></ul>
+            <ul class="select-list">
+              <li class="select-item"><button data-select-item>All</button></li>
+              <li class="select-item"><button data-select-item>Machine Learning</button></li>
+              <li class="select-item"><button data-select-item>Deep Learning</button></li>
+              <li class="select-item"><button data-select-item>Generative AI</button></li>
+              <li class="select-item"><button data-select-item>Reinforcement Learning</button></li>
+            </ul>
 
           </div>
 
           <ul class="project-list">
-<li class="project-item active" data-filter-item data-category="ai"><a href="https://github.com/chandusriii/aarohi-voice-ai-healthcare" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&h=520&fit=crop&auto=format" alt="Healthcare professional using digital medical technology" loading="lazy"></figure><h3 class="project-title">Aarohi AI — Healthcare Voice Platform</h3><p class="project-category">Healthcare Voice AI</p></a></li>
-<li class="project-item active" data-filter-item data-category="deep learning"><a href="https://github.com/chandusriii/huggingface-text-summarizer" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&h=520&fit=crop&auto=format" alt="Documents and notes for text summarization" loading="lazy"></figure><h3 class="project-title">Dialogue Text Summarizer</h3><p class="project-category">Text Summarization</p></a></li>
-<li class="project-item active" data-filter-item data-category="ai"><a href="https://github.com/chandusriii/AIML-PROJECT-" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&h=520&fit=crop&auto=format" alt="Digital knowledge retrieval and data search" loading="lazy"></figure><h3 class="project-title">RAG Chat with PDFs</h3><p class="project-category">PDF Question Answering</p></a></li>
-<li class="project-item active" data-filter-item data-category="deep learning"><a href="https://github.com/chandusriii/Reinforcement-Learning-Lab" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900&h=520&fit=crop&auto=format" alt="Interactive digital simulation environment" loading="lazy"></figure><h3 class="project-title">Reinforcement Learning Lab</h3><p class="project-category">Deep Reinforcement Learning</p></a></li>
+<li class="project-item active" data-filter-item data-category="generative ai"><a href="https://github.com/chandusriii/aarohi-voice-ai-healthcare" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=900&h=520&fit=crop&auto=format" alt="Healthcare professional using digital medical technology" loading="lazy"></figure><h3 class="project-title">Aarohi AI — Healthcare Voice Platform</h3><p class="project-category">Healthcare Voice AI</p></a></li>
+<li class="project-item active" data-filter-item data-category="generative ai"><a href="https://github.com/chandusriii/huggingface-text-summarizer" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?w=900&h=520&fit=crop&auto=format" alt="Documents and notes for text summarization" loading="lazy"></figure><h3 class="project-title">Dialogue Text Summarizer</h3><p class="project-category">Text Summarization</p></a></li>
+<li class="project-item active" data-filter-item data-category="generative ai"><a href="https://github.com/chandusriii/AIML-PROJECT-" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=900&h=520&fit=crop&auto=format" alt="Digital knowledge retrieval and data search" loading="lazy"></figure><h3 class="project-title">RAG Chat with PDFs</h3><p class="project-category">PDF Question Answering</p></a></li>
+<li class="project-item active" data-filter-item data-category="reinforcement learning"><a href="https://github.com/chandusriii/Reinforcement-Learning-Lab" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?w=900&h=520&fit=crop&auto=format" alt="Interactive digital simulation environment" loading="lazy"></figure><h3 class="project-title">Reinforcement Learning Lab</h3><p class="project-category">Deep Reinforcement Learning</p></a></li>
 <li class="project-item active" data-filter-item data-category="machine learning"><a href="https://github.com/chandusriii/creditwise-credit-risk-loan-approval" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=900&h=520&fit=crop&auto=format" alt="Financial analytics and credit risk assessment" loading="lazy"></figure><h3 class="project-title">CreditWise — Credit Risk Prediction</h3><p class="project-category">Credit Risk</p></a></li>
 <li class="project-item active" data-filter-item data-category="deep learning"><a href="https://github.com/chandusriii/RNN-for-sentiment-analysis-" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=900&h=520&fit=crop&auto=format" alt="Cinema screen representing movie review sentiment analysis" loading="lazy"></figure><h3 class="project-title">IMDb Sentiment Analysis</h3><p class="project-category">Sentiment Analysis</p></a></li>
 <li class="project-item active" data-filter-item data-category="deep learning"><a href="https://github.com/chandusriii/Multi-Class-Image-Classification-Using-CNN" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=900&h=520&fit=crop&auto=format" alt="Visual dataset for image classification" loading="lazy"></figure><h3 class="project-title">Multi-Class Image Classification</h3><p class="project-category">Image Classification</p></a></li>
-<li class="project-item active" data-filter-item data-category="ai"><a href="https://github.com/chandusriii/problem-1-1-video-classifier" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=900&h=520&fit=crop&auto=format" alt="Video camera and digital media production" loading="lazy"></figure><h3 class="project-title">Lightweight Video Classifier</h3><p class="project-category">Multimodal AI</p></a></li>
-<li class="project-item active" data-filter-item data-category="ai"><a href="https://github.com/chandusriii/problem-1-2-user-intent-classifier" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&h=520&fit=crop&auto=format" alt="Connected digital network representing user intent analysis" loading="lazy"></figure><h3 class="project-title">User Intent Classifier</h3><p class="project-category">NLP & AI Systems</p></a></li>
+<li class="project-item active" data-filter-item data-category="deep learning"><a href="https://github.com/chandusriii/problem-1-1-video-classifier" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?w=900&h=520&fit=crop&auto=format" alt="Video camera and digital media production" loading="lazy"></figure><h3 class="project-title">Lightweight Video Classifier</h3><p class="project-category">Multimodal AI</p></a></li>
+<li class="project-item active" data-filter-item data-category="machine learning"><a href="https://github.com/chandusriii/problem-1-2-user-intent-classifier" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=900&h=520&fit=crop&auto=format" alt="Connected digital network representing user intent analysis" loading="lazy"></figure><h3 class="project-title">User Intent Classifier</h3><p class="project-category">NLP & AI Systems</p></a></li>
 <li class="project-item active" data-filter-item data-category="machine learning"><a href="https://github.com/chandusriii/novagen-health-risk-classification" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=900&h=520&fit=crop&auto=format" alt="Healthcare technology and medical data" loading="lazy"></figure><h3 class="project-title">NovaGen Health Risk Classification</h3><p class="project-category">Machine Learning</p></a></li>
 <li class="project-item active" data-filter-item data-category="machine learning"><a href="https://github.com/chandusriii/smartcart-clustering-system" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=900&h=520&fit=crop&auto=format" alt="Retail shopping and customer analytics" loading="lazy"></figure><h3 class="project-title">SmartCart Clustering System</h3><p class="project-category">Unsupervised Learning</p></a></li>
 <li class="project-item active" data-filter-item data-category="machine learning"><a href="https://github.com/chandusriii/house_price_prediction" target="_blank" rel="noreferrer"><figure class="project-img"><div class="project-item-icon-box"><ion-icon name="open-outline"></ion-icon></div><img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=900&h=520&fit=crop&auto=format" alt="Residential property representing house price prediction" loading="lazy"></figure><h3 class="project-title">House Price Prediction</h3><p class="project-category">Regression</p></a></li>
