@@ -1,215 +1,97 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=170&color=0d1117&fontColor=F5C451&text=CHANDU%20SRI&fontSize=48&fontAlignY=42&desc=AI%20%2F%20ML%20ENGINEER&descAlignY=68&descSize=18" alt="Chandu Sri — AI/ML Engineer, dark charcoal and gold banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=180&color=0d1117&fontColor=F5C451&text=CHANDU%20SRI&fontSize=52&fontAlignY=40&desc=AI%2FML%20ENGINEER%20%7C%20APPLIED%20AI%20%7C%20GENERATIVE%20AI&descAlignY=68&descSize=16" alt="Chandu Sri — AI/ML Engineer" />
 
-**Turning data into useful, measurable AI solutions.**
+### Building practical AI systems with Python, machine learning and modern AI.
 
-<a href="https://chandusriii.github.io/chandusriii/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20Website-F5C451?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
-<a href="https://github.com/chandusriii"><img src="https://img.shields.io/badge/GITHUB-Explore%20Projects-F5C451?style=for-the-badge&labelColor=171717" alt="GitHub" /></a>
-
-<img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=18&pause=1400&color=F5C451&center=true&vCenter=true&width=760&lines=Machine+Learning+%7C+Applied+AI;Python+%7C+Data+%7C+Model+Evaluation;Understand+%E2%86%92+Build+%E2%86%92+Evaluate+%E2%86%92+Improve" alt="AI/ML engineering" />
+<a href="https://chandusriii.github.io/chandusriii/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-F5C451?style=for-the-badge&labelColor=171717" alt="Portfolio" /></a>
+<a href="https://linkedin.com/in/chandusri-ai-ml"><img src="https://img.shields.io/badge/LINKEDIN-Connect-F5C451?style=for-the-badge&labelColor=171717" alt="LinkedIn" /></a>
 
 </div>
 
 ---
 
-## 01 · ABOUT ME
+## About
 
-I’m **Chandu Sri**, an aspiring AI/ML Engineer who enjoys turning ideas, data, and emerging AI techniques into practical solutions. I’m especially interested in building systems that do more than work on paper — they should be understandable, measurable, and useful in the real world.
+I'm **Chandu Sri**, an AI/ML Engineer with a B.Tech in Artificial Intelligence & Machine Learning. I enjoy taking ideas from experimentation to working applications — understanding the data, building and evaluating models, and connecting AI capabilities to useful workflows.
 
-From exploring datasets and experimenting with models to building end-to-end AI projects, I focus on learning by building, evaluating with evidence, and improving through iteration. I value clean Python, thoughtful problem-solving, and documenting the decisions behind the code.
+My interests include **machine learning, deep learning, NLP, computer vision, Generative AI and agentic systems**. I value clear engineering, measurable evaluation, and projects that solve meaningful problems.
 
-<div align="center">
+- Focus: Applied AI, ML engineering, LLM applications and agentic workflows
+- Core language: Python
+- Based in: Andhra Pradesh, India
+- Portfolio: [chandusriii.github.io/chandusriii](https://chandusriii.github.io/chandusriii/)
 
-**CURIOUS MINDSET · HANDS-ON BUILDING · EVIDENCE-DRIVEN IMPROVEMENT**
+## What I Build
 
-</div>
+| Area | Work |
+| --- | --- |
+| Machine Learning | Classification, regression, clustering, feature engineering and model evaluation |
+| Deep Learning | Neural networks, model training and experimentation with TensorFlow and PyTorch |
+| Generative AI | Transformer models, text summarization and LLM-powered applications |
+| Agentic AI | Tool-using workflows, task orchestration and AI assistants |
+| Applied AI | NLP, computer vision and voice-enabled application prototypes |
 
----
+## Technical Skills
 
-## 02 · WHAT I WORK ON
+**Languages & Data**  
+Python · SQL · NumPy · Pandas
 
-<table>
-<tr><td width="50%" valign="top"><h3>Machine Learning</h3>Regression, classification, clustering, feature engineering, model comparison, and evaluation.</td><td width="50%" valign="top"><h3>Applied AI</h3>NLP, computer vision, multimodal AI, and practical AI-powered workflows.</td></tr>
-<tr><td width="50%" valign="top"><h3>AI Engineering</h3>Python applications, APIs, reproducible experiments, and maintainable project structure.</td><td width="50%" valign="top"><h3>Data Science</h3>Data cleaning, exploratory analysis, visualisation, and insights from data.</td></tr>
-</table>
+**Machine Learning & Deep Learning**  
+Scikit-learn · TensorFlow · PyTorch · OpenCV · Model Evaluation · Feature Engineering
 
----
+**Generative AI & Application Development**  
+Hugging Face · NLP fundamentals · LLM concepts · RAG fundamentals · API development
 
-## 03 · TECH STACK
+**Tools**  
+Git · GitHub · VS Code · Jupyter Notebook · Google Colab
 
-<div align="center">
+## Featured Projects
 
-**LANGUAGES & DATA**
+### 🤖 [Agentic AI Platform](https://github.com/chandusriii/Agentic-AI-Platform)
+An evolving platform for experimenting with AI agents and task-oriented workflows.  
+**Focus:** Agentic AI · Python · LLM applications
 
-<img src="https://skillicons.dev/icons?i=python,java,js,mysql,numpy,pandas&perline=6" alt="Programming and data tools" />
+### 🏥 [Aarohi — Healthcare Voice AI](https://github.com/chandusriii/aarohi-voice-ai-healthcare)
+A hospital-side voice assistant prototype for front-desk intake, appointment workflows, emergency red-flag escalation and staff handoff.  
+**Focus:** Voice AI · Healthcare workflows · Application design
 
-**MACHINE LEARNING & AI**
+### ✍️ [Hugging Face Text Summarizer](https://github.com/chandusriii/huggingface-text-summarizer)
+A transformer-based text summarization project exploring the T5 model and the SAMSum conversational dataset.  
+**Focus:** NLP · Transformers · Hugging Face · T5
 
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,opencv&perline=6" alt="Machine learning tools" />
+### 🎨 [Generative Adversarial Networks](https://github.com/chandusriii/Generative-Adversarial-Networks)
+Experiments and learning implementations focused on generative modelling with GANs.  
+**Focus:** Deep Learning · Generative Models · PyTorch
 
-**DEVELOPMENT TOOLS**
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,fastapi,react,docker&perline=6" alt="Development tools" />
-
-</div>
-
-- **ML foundations:** supervised learning, regression, classification, clustering, model validation, metrics, and hyperparameter tuning.
-- **Data workflow:** Pandas, NumPy, data cleaning, exploratory analysis, and feature preparation.
-- **AI areas:** NLP, computer vision, deep learning, and multimodal AI.
-- **Building & shipping:** Git/GitHub, Jupyter, APIs, FastAPI, and documentation.
-
----
-
-## 04 · SELECTED PROJECTS
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🎬 [Lightweight Video Classifier](https://github.com/chandusriii/problem-1-1-video-classifier)
-
-Multimodal AI · Video Understanding
-
-A lightweight video-classification workflow focused on benchmarking and balancing model quality with runtime constraints.
-
-<img src="https://img.shields.io/badge/VIDEO%20AI-BENCHMARKING-F5C451?style=flat-square&labelColor=171717" alt="Video AI and benchmarking" />
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 [User Intent Classifier](https://github.com/chandusriii/problem-1-2-user-intent-classifier)
-
-NLP · Classification
-
-Explores mapping language inputs to meaningful user intents.
-
-<img src="https://img.shields.io/badge/NLP-CLASSIFICATION-F5C451?style=flat-square&labelColor=171717" alt="NLP classification" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🩺 [NovaGen Health Risk Classification](https://github.com/chandusriii/novagen-health-risk-classification)
-
-Machine Learning · Classification
-
-A structured-data classification project focused on an applied health-risk prediction workflow.
-
-<img src="https://img.shields.io/badge/MACHINE%20LEARNING-EVALUATION-F5C451?style=flat-square&labelColor=171717" alt="Machine learning and evaluation" />
-
-</td>
-<td width="50%" valign="top">
-
-### 🛒 [SmartCart Clustering System](https://github.com/chandusriii/smartcart-clustering-system)
-
-Unsupervised Learning · Clustering
-
-Explores patterns and groups within data using a clustering workflow.
-
-<img src="https://img.shields.io/badge/CLUSTERING-DATA%20ANALYSIS-F5C451?style=flat-square&labelColor=171717" alt="Clustering and data analysis" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🧠 [Power Plant Energy Prediction — ANN Regression](https://github.com/chandusriii/power-plant-energy-prediction-ann)
-
-Deep Learning · PyTorch · Regression
-
-A feed-forward neural network predicting power plant electrical output from four environmental measurements. Includes leakage-aware preprocessing, validation-based checkpoint selection, training curves, and held-out regression metrics.
-
-<img src="https://img.shields.io/badge/PYTORCH-ANN%20REGRESSION-F5C451?style=flat-square&labelColor=171717" alt="PyTorch ANN regression" />
-
-### 🌴 [Date Fruit Classification — ANN](https://github.com/chandusriii/date-fruit-classification-ann)
-
-Deep Learning · PyTorch · Multi-class Classification
-
-A neural network classifying seven date-fruit varieties from 34 numerical features, with stratified data splitting, class-aware evaluation, and a reproducible training workflow.
-
-<img src="https://img.shields.io/badge/PYTORCH-ANN%20CLASSIFICATION-F5C451?style=flat-square&labelColor=171717" alt="PyTorch ANN classification" />
+### 📊 [Machine Learning from Scratch](https://github.com/chandusriii/machine-learning-from-scratch)
+A hands-on repository for understanding core machine learning algorithms through implementation.  
+**Focus:** ML fundamentals · Algorithms · Python
 
 ### 🏡 [House Price Prediction](https://github.com/chandusriii/house_price_prediction)
+A supervised learning project covering data preparation, regression modelling and evaluation.  
+**Focus:** Regression · Scikit-learn · Feature Engineering
 
-Regression · Supervised Learning
+[Explore all repositories →](https://github.com/chandusriii?tab=repositories)
 
-A structured-data regression project for estimating house prices.
+## Experience & Achievements
 
-<img src="https://img.shields.io/badge/REGRESSION-SUPERVISED%20LEARNING-F5C451?style=flat-square&labelColor=171717" alt="Regression and supervised learning" />
+- **AI/ML Intern — Arenesha AI Labs** | Jul–Dec 2025
+- **AI on Azure Program — EduNet Foundation / Microsoft & AICTE** | Jul 2025
+- **AI & NLP Training — ExcelR Solutions** | Jun 2024
 
-</td>
-<td width="50%" valign="top">
+- 🥈 2nd Place — GDG Hackathon
+- 🥈 2nd Place — Project Expo 2025
+- 🏅 Finalist — TechTrek National-Level Industry Hackathon
 
-### ❤️ [Heart Disease Prediction](https://github.com/chandusriii/Heart-Disease-Prediction-Logistic-Regression)
+## Connect
 
-Logistic Regression · Classification
-
-An educational binary-classification project using healthcare data. Not intended for medical diagnosis or clinical decision-making.
-
-<img src="https://img.shields.io/badge/CLASSIFICATION-MODEL%20METRICS-F5C451?style=flat-square&labelColor=171717" alt="Classification and model metrics" />
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🌸 [Iris Flower Classification](https://github.com/chandusriii/iris-flower-ml-classification)
-
-Classification · ML Fundamentals
-
-A classic project covering dataset preparation, model training, and prediction.
-
-<img src="https://img.shields.io/badge/SCIKIT--LEARN-CLASSIFICATION-F5C451?style=flat-square&labelColor=171717" alt="Scikit-learn classification" />
-
-</td>
-<td width="50%" valign="top">
-
-### ⚙️ [Machine Learning from Scratch](https://github.com/chandusriii/machine-learning-from-scratch)
-
-Algorithms · Foundations
-
-A hands-on repository for learning core ML concepts through implementation and experimentation.
-
-<img src="https://img.shields.io/badge/ALGORITHMS-ML%20FUNDAMENTALS-F5C451?style=flat-square&labelColor=171717" alt="Algorithms and ML fundamentals" />
-
-</td>
-</tr>
-</table>
-
----
-
----
-
-## 06 · EXPERIENCE & LEARNING
-
-- **Apna College · Learning & Project Implementation** — 2026
-- **Web & Full Stack Java Developer Intern** — March–May 2025
-- **Edu-net Foundation · Microsoft Initiative / AICTE Collaboration** — June–July 2025
-- **Data Science Intern · ExcelR Solutions** — May–June 2024
-- **AI & ML Intern · BIST Technologies** — May–June 2024
-
-I’m a 2026 graduate in Artificial Intelligence & Machine Learning, interested in entry-level AI/ML engineering opportunities where I can contribute, learn from experienced teams, and build reliable products.
-
----
-
-## 07 · ACHIEVEMENTS
-
-- 🥈 **GDG Hackathon** — 2nd Place
-- 🏆 **TechTrek National-Level Industry Hackathon** — Finalist
-- 🥈 **Project Expo 2025** — 2nd Place
-
----
-
-## 08 · LET’S CONNECT
+- Portfolio: [chandusriii.github.io/chandusriii](https://chandusriii.github.io/chandusriii/)
+- LinkedIn: [linkedin.com/in/chandusri-ai-ml](https://linkedin.com/in/chandusri-ai-ml)
+- GitHub: [github.com/chandusriii](https://github.com/chandusriii)
 
 <div align="center">
 
-<a href="https://chandusriii.github.io/chandusriii/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore%20My%20Work-F5C451?style=for-the-badge&labelColor=171717" alt="Portfolio website" /></a>
-<a href="https://github.com/chandusriii"><img src="https://img.shields.io/badge/GITHUB-Follow%20My%20Work-F5C451?style=for-the-badge&labelColor=171717" alt="GitHub profile" /></a>
-
-<br/><br/>
-*Curious by nature. Evidence-driven by practice. Always building.*
+*Learn continuously. Build thoughtfully. Improve with evidence.*
 
 </div>
